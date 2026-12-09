@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "bun run --watch index.ts",
     "start": "bun run index.ts",
-    "typecheck": "bun check"
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"No tests\" && exit 0",
+    "lint": "echo \"No lint\" && exit 0"
   },
   "dependencies": {
     "mysql2": "^3.14.0"
